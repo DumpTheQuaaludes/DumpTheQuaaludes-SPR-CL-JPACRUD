@@ -1,7 +1,7 @@
-commit 96e6fbbbce5d7938b8541cd4ba3709acd99f9760
+commit 23153c4a4520772c307ea2ee487f055a40111649
 Author: DumpTheQuaaludes <DumpTheQuaaludes@github.com>
-Date:   Tue Nov 11 03:58:39 2025 +0000
+Date:   Tue Nov 11 03:59:17 2025 +0000
 
-    added getStoreById and deleteStore
+    added function to getStoreByID
 
- 2 files changed, 9 insertions(+), 2 deletions(-)
+ 1 file changed, 4 insertions(+), 4 deletions(-)

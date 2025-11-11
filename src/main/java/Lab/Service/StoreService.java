@@ -24,20 +24,18 @@ public class StoreService {
         return this.storeRepository.save(store);
     }
     /**
-     * TODO: get all store entities
      * @return all store entities
      */
     public List<Store> getAllStores(){
         return storeRepository.findAll();
     }
     /**
-     * TODO: given an id of a store, return the store.
      *
      * @param id id of store entity
      * @return a store entity
      */
     public Store getStoreById(long id){
-        return storeRepository.findById(null);
+        return storeRepository.findById(id).orElse(null);
     }
     /**
      * TODO: given an id of an existing store, delete the store
@@ -51,6 +49,12 @@ public class StoreService {
      * @return the updated store entity
      */
     public Store updateStore(long id, Store replacement){
+        if(storeRepository.existsById(id))
+        {
+            replacement.setId(id);
+            return storeRepository.save(replacement);
+        }
+
         return null;
     }
 
