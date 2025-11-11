@@ -1,7 +1,7 @@
-commit b8d3d58ec7268b3ad969d7611ab9b99a15ff3254
+commit 96e6fbbbce5d7938b8541cd4ba3709acd99f9760
 Author: DumpTheQuaaludes <DumpTheQuaaludes@github.com>
-Date:   Tue Nov 11 03:52:44 2025 +0000
+Date:   Tue Nov 11 03:58:39 2025 +0000
 
-    added persistStore and getAllStores
+    added getStoreById and deleteStore
 
- 13 files changed, 4 insertions(+), 3 deletions(-)
+ 2 files changed, 9 insertions(+), 2 deletions(-)
