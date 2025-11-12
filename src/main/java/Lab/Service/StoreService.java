@@ -38,7 +38,6 @@ public class StoreService {
         return storeRepository.findById(id).orElse(null);
     }
     /**
-     * TODO: given an id of an existing store, delete the store
      */
     public void deleteStore(long id){
         storeRepository.deleteById(id);
@@ -49,10 +48,14 @@ public class StoreService {
      * @return the updated store entity
      */
     public Store updateStore(long id, Store replacement){
-        if(storeRepository.existsById(id))
+        Optional<Store> optionalStore = storeRepository.findById(id);
+        if(optionalStore.isPresent())
         {
-            replacement.setId(id);
-            return storeRepository.save(replacement);
+            Store store = optionalStore.get();
+            store.setName(replacement.getName());
+            store.setAddress(replacement.getAddress());
+            storeRepository.save(store);
+            return store;
         }
 
         return null;
